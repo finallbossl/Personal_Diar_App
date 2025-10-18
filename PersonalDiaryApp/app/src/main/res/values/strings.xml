@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Nhật ký Cá nhân</string>
+    <string name="add_entry">Thêm ghi chú</string>
+    <string name="edit_entry">Chỉnh sửa ghi chú</string>
+    <string name="delete_entry">Xóa ghi chú</string>
+    <string name="settings">Cài đặt</string>
+    <string name="search_hint">Tìm kiếm theo tiêu đề...</string>
+    <string name="title_hint">Tiêu đề</string>
+    <string name="content_hint">Nội dung</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="delete">Xóa</string>
+    <string name="confirm_delete">Bạn có chắc chắn muốn xóa ghi chú này?</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="font_small">Nhỏ</string>
+    <string name="font_medium">Vừa</string>
+    <string name="font_large">Lớn</string>
+    <string name="export_internal">Xuất vào bộ nhớ trong</string>
+    <string name="export_external">Xuất vào bộ nhớ ngoài</string>
+    <string name="view_internal">Xem file bộ nhớ trong</string>
+</resources>
